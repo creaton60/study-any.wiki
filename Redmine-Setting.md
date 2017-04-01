@@ -1,5 +1,5 @@
 
-** 1. SSL certificate connection error**
+### 1. SSL certificate connection error
 ***
 
    bundle install 실행 시 접속을 못하는 에러 발생 (3번 시도 후 error 출력)
@@ -12,14 +12,14 @@
 
 
 
-** 2. Redmine plugin 설치 명령어**
+### 2. Redmine plugin 설치 명령어
 ***
 
     `redmine wiki : http://www.redmine.org/projects/redmine/wiki/Plugins`
 
 
 
-** 3. Redmine Plugin 을 이용한 Slack 연동**
+### 3. Redmine Plugin 을 이용한 Slack 연동
 ***
 
    1) git 플러그인 이용하여 다운로드
