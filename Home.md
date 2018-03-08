@@ -4,5 +4,5 @@ Study & Practice Information
 
 괜히 어렵게 쓰지 말고 두서 없이 그냥 정리하자.
 
-[[Redmine Setting]]
-[[인텔리J]]
+* [[Redmine Setting]]
+* [[인텔리J]]
