@@ -7,3 +7,5 @@ Study & Practice Information
 * [[Redmine Setting]]
 * [[인텔리J]]
 * [[Akka]]
+* [[Couchbase]]
+* [[Architecture]]
