@@ -9,3 +9,4 @@ Study & Practice Information
 * [[Akka]]
 * [[Couchbase]]
 * [[Architecture]]
+* [[Diary]]
