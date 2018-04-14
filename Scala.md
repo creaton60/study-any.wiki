@@ -11,3 +11,5 @@
 * Isomorphism
   * https://en.wikipedia.org/wiki/Isomorphism
   * https://github.com/stew/funlib/blob/master/core/src/main/scala/Isomorphism.scala
+* Type class 가 대안
+  * 매크로 직접 다루는 것은 권하지 않는데...(어렵나비)
