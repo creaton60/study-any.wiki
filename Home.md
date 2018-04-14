@@ -10,3 +10,4 @@ Study & Practice Information
 * [[Couchbase]]
 * [[Architecture]]
 * [[Diary]]
+* [[Scala]]
