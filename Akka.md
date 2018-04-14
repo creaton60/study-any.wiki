@@ -18,3 +18,12 @@
 * 물론 이번에 많은 시행착오를 겪으면서 충분히 깔끔한 모델을 만들어 내긴 했다.
 * 빨리 하나 주제 잡고 만들어서 오픈소스로 공개하고 싶다.
 * 작업하면서 Akka에 대한 이슈가 발생하면 하나하나 적도록 하겠다.
+
+### Akka in Practice (Scala Night Session Information)
+
+* Key word
+  - 뱅크샐러드 ( 광고 )
+  - 카드 추천 기능 based in Akka
+  - 분산컴퓨팅 + Pattern Matching
+  - Actor Model
+  - pizza 돌려 먹기 방식으로 설명 
