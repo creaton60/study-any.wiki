@@ -8,7 +8,7 @@
   * 인터넷 및 호스트의 수가 증가
   * 규모가 커지면서 호스트 이름 + IP Record 자동 관리 체계 필요.
 
-   ### DNS의 구성 요소
+### DNS의 구성 요소
 * Domain Name Space
   * DNS 는 거대한 분산 네이밍 시스템
   * Domain Name Space는 DNS 저장/관리하는 계층적 구조
