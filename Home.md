@@ -9,7 +9,6 @@ Study & Practice Information
 * [[Akka]]
 * [[Couchbase]]
 * [[Architecture]]
-* [[Diary]]
 * [[Scala]]
 * [[Protocol]]
 * [[MQTT]]
